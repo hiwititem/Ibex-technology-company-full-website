@@ -34,6 +34,7 @@ Route::get('/postedBlog', function () {
     return view('admin.blogs.index',compact('postedBlog'));
 });
 Route::get('/admin/blogs', [BlogController::class, 'index'])->name('admin.blogs.index');
+Route::get('/adu', [BlogController::class, ''])->name('admin.blogs.index');
 
 
 
